@@ -27,7 +27,7 @@ public class TurnoController {
         System.out.println("Carta de mazo de descartes: " + visible);
         
         if (jugador instanceof IA ia) {
-        	
+        	System.out.println("Mano actual: " + jugador.getMano());
             if (visible != null && ia.quiereRoboDescarte(visible)) {
                 cartaRobada = ronda.robarDescartes();
             } else {
